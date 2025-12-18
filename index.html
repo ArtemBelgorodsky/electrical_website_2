@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ЭлектроСервис - Надежный электромонтаж под ключ</title>
+    <link rel="manifest" href="manifest.json">
+    <meta name="description" content="Профессиональный электромонтаж в Москве и области. Гарантия 5 лет. Работаем по ГОСТ. Срочный вызов 24/7.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/print.css" media="print">
+</head>
+<body>
+    <header id="header"></header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1 class="hero-title">Надежный электромонтаж под ключ</h1>
+                    <p class="hero-subtitle">Гарантия 5 лет. Работаем по ГОСТ. Срочный вызов 24/7</p>
+                    <div class="hero-buttons">
+                        <a href="#calculator" class="btn-primary">Рассчитать стоимость</a>
+                        <button class="btn-secondary" onclick="openModal('callModal')">Вызвать электрика</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Advantages Section -->
+        <section class="advantages">
+            <div class="container">
+                <h2 class="section-title">Почему выбирают нас</h2>
+                <div class="advantages-grid">
+                    <div class="advantage-card">
+                        <div class="advantage-icon">⚡</div>
+                        <h3>Опытные электрики с допусками</h3>
+                        <p>Все мастера имеют допуски к работе под напряжением и проходят регулярное обучение</p>
+                    </div>
+                    <div class="advantage-card">
+                        <div class="advantage-icon">💰</div>
+                        <h3>Честная смета без доплат</h3>
+                        <p>Фиксированная цена по договору. Никаких скрытых платежей и накруток</p>
+                    </div>
+                    <div class="advantage-card">
+                        <div class="advantage-icon">🛡️</div>
+                        <h3>Гарантия на работы и материалы</h3>
+                        <p>5 лет гарантии на все виды работ. Используем только качественные материалы</p>
+                    </div>
+                    <div class="advantage-card">
+                        <div class="advantage-icon">⏰</div>
+                        <h3>Работаем 24/7 (аварийные службы)</h3>
+                        <p>Ремонтируем электропроводку в любое время. Срочный выезд в течение 30 минут</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Preview Section -->
+        <section class="services-preview">
+            <div class="container">
+                <h2 class="section-title">Наши услуги</h2>
+                <div class="services-grid">
+                    <a href="services.html" class="service-card">
+                        <div class="service-image" style="background-image: url('https://avatars.mds.yandex.net/i?id=69cb024f85c7bfae20b540151d916db9_l-8389306-images-thumbs&n=13');"></div>
+                        <div class="service-content">
+                            <h3>Электромонтаж в квартире/доме</h3>
+                            <p>Полный комплекс работ: от проекта до сдачи</p>
+                        </div>
+                    </a>
+                    <a href="services.html" class="service-card">
+                        <div class="service-image" style="background-image: url('https://avatars.mds.yandex.net/i?id=12311222a8e78a39e63cc79b5d904bf5_l-5304749-images-thumbs&n=13');"></div>
+                        <div class="service-content">
+                            <h3>Электромонтаж в офисе/магазине</h3>
+                            <p>Профессиональный монтаж для коммерческих объектов</p>
+                        </div>
+                    </a>
+                    <a href="services.html" class="service-card">
+                        <div class="service-image" style="background-image: url('https://frankfurt.apollo.olxcdn.com/v1/files/55nql2hh1bfo-KZ/image;s=1200x799');"></div>
+                        <div class="service-content">
+                            <h3>Замена электропроводки</h3>
+                            <p>Без пыли и грязи. С гарантией 5 лет</p>
+                        </div>
+                    </a>
+                    <a href="services.html" class="service-card">
+                        <div class="service-image" style="background-image: url('https://avatars.mds.yandex.net/get-ydo/3925651/2a000001924219049f3e2c03d6486d09611b/diploma');"></div>
+                        <div class="service-content">
+                            <h3>Установка и сборка электрощитов</h3>
+                            <p>Проектирование и монтаж по всем нормам ПУЭ</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Preview Section -->
+        <section class="portfolio-preview">
+            <div class="container">
+                <h2 class="section-title">Наши работы</h2>
+                <div class="portfolio-grid">
+                    <div class="portfolio-item">
+                        <img src="https://avatars.mds.yandex.net/get-ydo/1817195/2a0000016cb7e5d53c237d705c7a29d6b6fe/diploma" alt="Квартира">
+                        <div class="portfolio-overlay">
+                            <h4>Квартира 2-комнатная</h4>
+                            <p>Полная замена проводки</p>
+                            <button class="btn-ghost" onclick="openImageModal('https://avatars.mds.yandex.net/get-ydo/1817195/2a0000016cb7e5d53c237d705c7a29d6b6fe/diploma')">Смотреть</button>
+                        </div>
+                    </div>
+                    <div class="portfolio-item">
+                        <img src="https://donetsk.paving-com.ru/wp-content/uploads/2024/07/montazh-elektroprovodki-v-chastnom-dome-1.webp" alt="Частный дом">
+                        <div class="portfolio-overlay">
+                            <h4>Частный дом</h4>
+                            <p>Монтаж электрощита</p>
+                            <button class="btn-ghost" onclick="openImageModal('https://donetsk.paving-com.ru/wp-content/uploads/2024/07/montazh-elektroprovodki-v-chastnom-dome-1.webp')">Смотреть</button>
+                        </div>
+                    </div>
+                    <div class="portfolio-item">
+                        <img src="https://setiplus.ru/foto/koroba/img_0048.jpg" alt="Офис">
+                        <div class="portfolio-overlay">
+                            <h4>Офис</h4>
+                            <p>Организация рабочих мест</p>
+                            <button class="btn-ghost" onclick="openImageModal('https://setiplus.ru/foto/koroba/img_0048.jpg')">Смотреть</button>
+                        </div>
+                    </div>
+                    <div class="portfolio-item">
+                        <img src="https://pse58.ru/wp-content/uploads/2025/01/art95.webp" alt="Кафе">
+                        <div class="portfolio-overlay">
+                            <h4>Кафе</h4>
+                            <p>Установка витринного освещения</p>
+                            <button class="btn-ghost" onclick="openImageModal('https://pse58.ru/wp-content/uploads/2025/01/art95.webp')">Смотреть</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="center-button">
+                    <a href="portfolio.html" class="btn-primary">Смотреть все проекты</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Calculator Section -->
+        <section id="calculator" class="calculator">
+            <div class="container">
+                <h2 class="section-title">Рассчитайте стоимость</h2>
+                <div class="calculator-container">
+                    <form class="calculator-form" onsubmit="return validateForm(event)">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="calcName">Ваше имя</label>
+                                <input type="text" id="calcName" placeholder="Введите имя" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="calcPhone">Номер телефона</label>
+                                <input type="tel" id="calcPhone" placeholder="+7 (___) ___-__-__" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="serviceType">Выберите тип работы</label>
+                            <select id="serviceType" onchange="calculateCost()">
+                                <option value="rozetka">Установка розетки</option>
+                                <option value="provodka">Замена проводки в 1-комн. квартире</option>
+                                <option value="switch">Установка выключателя</option>
+                                <option value="light">Монтаж точки освещения</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Дополнительные опции</label>
+                            <div class="checkbox-row">
+                                <label>
+                                    <input type="checkbox" value="cable" onchange="calculateCost()"> Кабель и материалы
+                                </label>
+                                <label>
+                                    <input type="checkbox" value="urgent" onchange="calculateCost()"> Срочный заказ (+30%)
+                                </label>
+                            </div>
+                        </div>
+                        <div class="cost-result">
+                            <h3>Примерная стоимость:</h3>
+                            <div class="cost-value" id="costValue">от 500 ₽</div>
+                        </div>
+                        <button type="submit" class="btn-primary">Получить точный расчет</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about">
+            <div class="container">
+                <h2 class="section-title">О компании</h2>
+                <div class="about-content">
+                    <p>Компания «ЭлектроСервис» работает на рынке электромонтажных услуг более 10 лет. За это время мы выполнили более 500 объектов различной сложности — от небольших квартир до крупных коммерческих помещений.</p>
+                    <p>Наша команда состоит из опытных электриков, каждый из которых имеет необходимые допуски и разрешения для работы с электрическими сетями. Мы строго соблюдаем все нормы ПУЭ и ГОСТ, что гарантирует безопасность и надежность наших работ.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta">
+            <div class="container">
+                <h2 class="section-title">Готовы начать работу?</h2>
+                <div class="cta-content">
+                    <form class="cta-form" onsubmit="return validateForm(event)">
+                        <div class="form-row">
+                            <input type="text" id="name" placeholder="Ваше имя" required>
+                            <input type="tel" id="phone" placeholder="+7 (___) ___-__-__" required>
+                        </div>
+                        <button type="submit" class="btn-primary">Перезвоните мне</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="footer"></footer>
+
+    <!-- Modal Windows -->
+    <div id="callModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('callModal')">×</span>
+            <h3>Вызвать электрика</h3>
+            <form onsubmit="return validateForm(event)">
+                <div class="form-group">
+                    <label for="callName">Ваше имя</label>
+                    <div class="input-group">
+                        <span class="input-icon">👤</span>
+                        <input type="text" id="callName" placeholder="Введите имя" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="callPhone">Номер телефона</label>
+                    <div class="input-group">
+                        <span class="input-icon">📞</span>
+                        <input type="tel" id="callPhone" placeholder="+7 (___) ___-__-__" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="callProblem">Опишите проблему</label>
+                    <div class="input-group">
+                        <span class="input-icon">📝</span>
+                        <textarea id="callProblem" placeholder="Опишите проблему"></textarea>
+                    </div>
+                </div>
+                <button type="submit" class="btn-primary">Вызвать</button>
+            </form>
+        </div>
+    </div>
+
+    <div id="calcModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('calcModal')">×</span>
+            <h3>Рассчитать стоимость</h3>
+            <form onsubmit="return validateForm(event)">
+                <div class="form-group">
+                    <label for="fio">ФИО</label>
+                    <div class="input-group">
+                        <span class="input-icon">👤</span>
+                        <input type="text" id="fio" placeholder="Введите ФИО" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Номер телефона</label>
+                    <div class="input-group">
+                        <span class="input-icon">📞</span>
+                        <input type="tel" id="phone" placeholder="+7 (___) ___-__-__" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="serviceSelect">Тип услуги</label>
+                    <div class="input-group">
+                        <span class="input-icon">🔧</span>
+                        <select id="serviceSelect" onchange="calculateCost()">
+                            <option value="">Выберите услугу</option>
+                            <option value="rozetka">Установка розетки</option>
+                            <option value="provodka">Замена проводки в 1-комн. квартире</option>
+                            <option value="switch">Установка выключателя</option>
+                            <option value="light">Монтаж точки освещения</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Дополнительные опции</label>
+                    <div class="checkbox-row">
+                        <label>
+                            <input type="checkbox" value="cable" onchange="calculateCost()"> Кабель и материалы
+                        </label>
+                        <label>
+                            <input type="checkbox" value="urgent" onchange="calculateCost()"> Срочный заказ (+30%)
+                        </label>
+                    </div>
+                </div>
+                <div class="cost-result">
+                    <h3>Примерная стоимость:</h3>
+                    <div class="cost-value" id="costValue">от 500 ₽</div>
+                </div>
+                <div class="form-group">
+                    <label for="taskDescription">Описание задачи</label>
+                    <div class="input-group">
+                        <span class="input-icon">📝</span>
+                        <textarea id="taskDescription" placeholder="Опишите задачу"></textarea>
+                    </div>
+                </div>
+                <button type="submit" class="btn-primary">Получить точный расчет</button>
+            </form>
+        </div>
+    </div>
+
+    <div id="portfolioModal" class="modal">
+        <div class="modal-content portfolio-modal-content">
+            <span class="close" onclick="closeModal('portfolioModal')">×</span>
+            <h3 id="portfolioModalTitle">Проект</h3>
+            <div id="portfolioModalImages"></div>
+            <p id="portfolioModalDescription"></p>
+        </div>
+    </div>
+
+    <div id="imageModal" class="modal">
+        <div class="modal-content image-modal-content">
+            <span class="close" onclick="closeModal('imageModal')">×</span>
+            <img id="modalImage" alt="Увеличенное изображение">
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Услуги - ЭлектроСервис</title>
+    <meta name="description" content="Профессиональные электромонтажные услуги в Новочеркасске и области. Гарантия 5 лет. Работаем по ГОСТ.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/print.css" media="print">
+</head>
+<body>
+    <header id="header"></header>
+
+    <main>
+        <section class="services-hero">
+            <div class="container">
+                <h1>Наши услуги</h1>
+                <p>Профессиональный электромонтаж любой сложности</p>
+            </div>
+        </section>
+
+        <section class="services">
+            <div class="container">
+                <h2 class="section-title">Жилой сектор</h2>
+                <div class="services-grid">
+                    <div class="service-item">
+                        <div class="service-icon">🏠</div>
+                        <h3>Полная замена проводки</h3>
+                        <p>Замена старой электропроводки в квартире или частном доме. Работаем без пыли и грязи.</p>
+                        <div class="service-meta">
+                            <span class="time">Срок: 1-3 дня</span>
+                            <span class="price">от 15 000 ₽</span>
+                        </div>
+                        <button class="btn-primary" onclick="openCalcModal('Полная замена проводки')">Рассчитать стоимость</button>
+                    </div>
+                    <div class="service-item">
+                        <div class="service-icon">🔌</div>
+                        <h3>Монтаж электроточек</h3>
+                        <p>Установка розеток, выключателей, распределительных коробок. Любые конфигурации.</p>
+                        <div class="service-meta">
+                            <span class="time">Срок: 1-2 часа</span>
+                            <span class="price">от 500 ₽</span>
+                        </div>
+                        <button class="btn-primary" onclick="openCalcModal('Монтаж электроточек')">Рассчитать стоимость</button>
+                    </div>
+                    <div class="service-item">
+                        <div class="service-icon">💡</div>
+                        <h3>Установка люстр/светильников</h3>
+                        <p>Монтаж и подключение любых видов осветительных приборов.</p>
+                        <div class="service-meta">
+                            <span class="time">Срок: 1-3 часа</span>
+                            <span class="price">от 800 ₽</span>
+                        </div>
+                        <button class="btn-primary" onclick="openCalcModal('Установка люстр/светильников')">Рассчитать стоимость</button>
+                    </div>
+                    <div class="service-item">
+                        <div class="service-icon">🌡️</div>
+                        <h3>Монтаж теплых полов</h3>
+                        <p>Электрический теплый пол под любое напольное покрытие. Гарантия на монтаж 5 лет.</p>
+                        <div class="service-meta">
+                            <span class="time">Срок: 1-2 дня</span>
+                            <span class="price">от 300 ₽/м²</span>
+                        </div>
+                        <button class="btn-primary" onclick="openCalcModal('Монтаж теплых полов')">Рассчитать стоимость</button>
+                    </div>
+                    <div class="service-item">
+                        <div class="service-icon">⚡</div>
+                        <h3>Заземление</h3>
+                        <p>Устройство заземляющих контуров для безопасной эксплуатации электроприборов.</p>
+                        <div class="service-meta">
+                            <span class="time">Срок: 1-2 дня</span>
+                            <span class="price">от 8 000 ₽</span>
+                        </div>
+                        <button class="btn-primary" onclick="openCalcModal('Заземление')">Рассчитать стоимость</button>
+                    </div>
+                    <div class="service-item">
+                        <div class="service-icon">🔌</div>
+                        <h3>Установка УЗО и автоматов</h3>
+                        <p>Подбор и монтаж устройств защитного отключения, автоматических выключателей.</p>
+                        <div class="service-meta">
+                            <span class="time">Срок: 1-3 часа</span>
+                            <span class="price">от 1 500 ₽</span>
+                        </div>
+                        <button class="btn-primary" onclick="openCalcModal('Установка УЗО и автоматов')">Рассчитать стоимость</button>
+                    </div>
+                </div>
+
+                <h2 class="section-title">Коммерческий сектор</h2>
+                <div class="services-grid">
+                    <div class="service-item">
+                        <div class="service-icon">🏢</div>
+                        <h3>Электромонтаж в офисах</h3>
+                        <p>Организация рабочих мест, монтаж кабель-каналов, установка распределительных щитов.</p>
+                        <div class="service-meta">
+                            <span class="time">Срок: 2-7 дней</span>
+                            <span class="price">от 25 000 ₽</span>
+                        </div>
+                        <button class="btn-primary" onclick="openCalcModal('Электромонтаж в офисах')">Рассчитать стоимость</button>
+                    </div>
+                    <div class="service-item">
+                        <div class="service-icon">🛒</div>
+                        <h3>Электромонтаж в магазинах</h3>
+                        <p>Установка витринного освещения, монтаж силового оборудования, системы безопасности.</p>
+                        <div class="service-meta">
+                            <span class="time">Срок: 3-10 дней</span>
+                            <span class="price">от 35 000 ₽</span>
+                        </div>
+                        <button class="btn-primary" onclick="openCalcModal('Электромонтаж в магазинах')">Рассчитать стоимость</button>
+                    </div>
+                    <div class="service-item">
+                        <div class="service-icon">🍽️</div>
+                        <h3>Электромонтаж в кафе и ресторанах</h3>
+                        <p>Подключение профессионального оборудования, монтаж систем вентиляции и вытяжек.</p>
+                        <div class="service-meta">
+                            <span class="time">Срок: 3-14 дней</span>
+                            <span class="price">от 40 000 ₽</span>
+                        </div>
+                        <button class="btn-primary" onclick="openCalcModal('Электромонтаж в кафе и ресторанах')">Рассчитать стоимость</button>
+                    </div>
+                    <div class="service-item">
+                        <div class="service-icon">⚡</div>
+                        <h3>Установка силовых линий</h3>
+                        <p>Монтаж кабельных линий для подключения мощного оборудования.</p>
+                        <div class="service-meta">
+                            <span class="time">Срок: 1-5 дней</span>
+                            <span class="price">от 15 000 ₽</span>
+                        </div>
+                        <button class="btn-primary" onclick="openCalcModal('Установка силовых линий')">Рассчитать стоимость</button>
+                    </div>
+                    <div class="service-item">
+                        <div class="service-icon">💡</div>
+                        <h3>Монтаж освещения для витрин</h3>
+                        <p>Светодиодная подсветка, точечное освещение, декоративная подсветка витрин.</p>
+                        <div class="service-meta">
+                            <span class="time">Срок: 1-3 дня</span>
+                            <span class="price">от 10 000 ₽</span>
+                        </div>
+                        <button class="btn-primary" onclick="openCalcModal('Монтаж освещения для витрин')">Рассчитать стоимость</button>
+                    </div>
+                    <div class="service-item">
+                        <div class="service-icon">🔌</div>
+                        <h3>Автоматизация и Умный дом</h3>
+                        <p>Установка систем управления освещением, климатом, безопасностью.</p>
+                        <div class="service-meta">
+                            <span class="time">Срок: 2-7 дней</span>
+                            <span class="price">от 30 000 ₽</span>
+                        </div>
+                        <button class="btn-primary" onclick="openCalcModal('Автоматизация и Умный дом')">Рассчитать стоимость</button>
+                    </div>
+                </div>
+
+                <h2 class="section-title">Аварийные услуги</h2>
+                <div class="services-grid">
+                    <div class="service-item">
+                        <div class="service-icon">🚨</div>
+                        <h3>Устранение короткого замыкания</h3>
+                        <p>Диагностика и устранение КЗ. Срочный выезд в течение 30 минут.</p>
+                        <div class="service-meta">
+                            <span class="time">Срок: 1-3 часа</span>
+                            <span class="price">от 3 000 ₽</span>
+                        </div>
+                        <button class="btn-primary" onclick="openCalcModal('Устранение короткого замыкания')">Рассчитать стоимость</button>
+                    </div>
+                    <div class="service-item">
+                        <div class="service-icon">🔧</div>
+                        <h3>Замена автоматов/розеток</h3>
+                        <p>Быстрая замена вышедших из строя элементов электрощита и розеток.</p>
+                        <div class="service-meta">
+                            <span class="time">Срок: 30 мин - 2 часа</span>
+                            <span class="price">от 1 000 ₽</span>
+                        </div>
+                        <button class="btn-primary" onclick="openCalcModal('Замена автоматов/розеток')">Рассчитать стоимость</button>
+                    </div>
+                    <div class="service-item">
+                        <div class="service-icon">🔍</div>
+                        <h3>Поиск неисправностей</h3>
+                        <p>Диагностика электропроводки с использованием профессионального оборудования.</p>
+                        <div class="service-meta">
+                            <span class="time">Срок: 1-4 часа</span>
+                            <span class="price">от 2 500 ₽</span>
+                        </div>
+                        <button class="btn-primary" onclick="openCalcModal('Поиск неисправностей')">Рассчитать стоимость</button>
+                    </div>
+                    <div class="service-item">
+                        <div class="service-icon">⚡</div>
+                        <h3>Восстановление электропитания</h3>
+                        <p>Полное восстановление электропитания после аварийных ситуаций.</p>
+                        <div class="service-meta">
+                            <span class="time">Срок: 2-8 часов</span>
+                            <span class="price">от 5 000 ₽</span>
+                        </div>
+                        <button class="btn-primary" onclick="openCalcModal('Восстановление электропитания')">Рассчитать стоимость</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="footer"></footer>
+
+    <!-- Modal Windows -->
+    <div id="calcModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('calcModal')">×</span>
+            <h3>Рассчитать стоимость</h3>
+            <form onsubmit="return validateForm(event)">
+                <div class="form-group">
+                    <label for="fio">ФИО</label>
+                    <div class="input-group">
+                        <span class="input-icon">👤</span>
+                        <input type="text" id="fio" placeholder="Введите ФИО" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Номер телефона</label>
+                    <div class="input-group">
+                        <span class="input-icon">📞</span>
+                        <input type="tel" id="phone" placeholder="+7 (___) ___-__-__" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="serviceSelect">Тип услуги</label>
+                    <div class="input-group">
+                        <span class="input-icon">🔧</span>
+                        <select id="serviceSelect" onchange="calculateCost()">
+                            <option value="">Выберите услугу</option>
+                            <option value="rozetka">Установка розетки</option>
+                            <option value="provodka">Замена проводки в 1-комн. квартире</option>
+                            <option value="switch">Установка выключателя</option>
+                            <option value="light">Монтаж точки освещения</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Дополнительные опции</label>
+                    <div class="checkbox-row">
+                        <label>
+                            <input type="checkbox" value="cable" onchange="calculateCost()"> Кабель и материалы
+                        </label>
+                        <label>
+                            <input type="checkbox" value="urgent" onchange="calculateCost()"> Срочный заказ (+30%)
+                        </label>
+                    </div>
+                </div>
+                <div class="cost-result">
+                    <h3>Примерная стоимость:</h3>
+                    <div class="cost-value" id="costValue">от 500 ₽</div>
+                </div>
+                <div class="form-group">
+                    <label for="taskDescription">Описание задачи</label>
+                    <div class="input-group">
+                        <span class="input-icon">📝</span>
+                        <textarea id="taskDescription" placeholder="Опишите задачу"></textarea>
+                    </div>
+                </div>
+                <button type="submit" class="btn-primary">Получить точный расчет</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

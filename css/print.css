@@ -1,0 +1,137 @@
+@media print {
+    /* Скрываем ненужные элементы при печати */
+    header,
+    footer,
+    .hero,
+    .advantages,
+    .services-preview,
+    .portfolio-preview,
+    .calculator,
+    .cta,
+    .modal,
+    .hamburger,
+    .portfolio-filters,
+    .btn-primary,
+    .btn-secondary,
+    .btn-ghost,
+    .social-btn {
+        display: none !important;
+    }
+    
+    /* Основной контент */
+    body {
+        font-family: Arial, sans-serif;
+        color: black;
+        background: white;
+        margin: 0;
+        padding: 20px;
+    }
+    
+    .container {
+        max-width: none;
+        padding: 0;
+    }
+    
+    /* Заголовки */
+    h1, h2, h3, h4 {
+        color: #1a365d;
+        page-break-after: avoid;
+    }
+    
+    .section-title {
+        text-align: left;
+        font-size: 1.5rem;
+        margin-bottom: 15px;
+    }
+    
+    .section-title::after {
+        display: none;
+    }
+    
+    /* Контент */
+    p, li {
+        font-size: 12pt;
+        line-height: 1.5;
+        margin-bottom: 10px;
+    }
+    
+    /* Таблицы */
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 20px 0;
+        font-size: 11pt;
+    }
+    
+    table th,
+    table td {
+        border: 1px solid #333;
+        padding: 8px;
+        text-align: left;
+    }
+    
+    table th {
+        background-color: #f0f0f0;
+        font-weight: bold;
+    }
+    
+    /* Списки */
+    ul, ol {
+        margin: 10px 0 10px 20px;
+    }
+    
+    /* Картинки */
+    img {
+        max-width: 100%;
+        height: auto;
+        display: block;
+        margin: 10px 0;
+    }
+    
+    /* Ссылки */
+    a {
+        color: #1a365d;
+        text-decoration: underline;
+    }
+    
+    /* Цитаты */
+    blockquote {
+        border-left: 4px solid #1a365d;
+        margin: 20px 0;
+        padding: 10px 20px;
+        background-color: #f8fafc;
+    }
+    
+    /* Адреса и контакты */
+    .contact-item {
+        border-bottom: 1px solid #ccc;
+        margin-bottom: 15px;
+        padding-bottom: 15px;
+    }
+    
+    .contact-item:last-child {
+        border-bottom: none;
+        margin-bottom: 0;
+        padding-bottom: 0;
+    }
+    
+    /* Разрывы страниц */
+    .page-break {
+        page-break-before: always;
+    }
+    
+    /* Увеличение контраста для печати */
+    .primary-color {
+        color: #1a365d !important;
+    }
+    
+    .accent-color {
+        color: #ffd166 !important;
+        background-color: #ffd166 !important;
+    }
+    
+    /* Удаление теней */
+    * {
+        box-shadow: none !important;
+    }
+}

@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты - ЭлектроСервис</title>
+    <link rel="manifest" href="manifest.json">
+    <meta name="description" content="Контакты компании ЭлектроСервис. Телефоны, адрес, график работы. Свяжитесь с нами!">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/print.css" media="print">
+</head>
+<body>
+    <header id="header"></header>
+
+    <main>
+        <section class="contacts-hero">
+            <div class="container">
+                <h1>Свяжитесь с нами</h1>
+                <p>Готовы начать работу? Оставьте заявку или позвоните нам</p>
+            </div>
+        </section>
+
+        <section class="contacts">
+            <div class="container">
+                <div class="contacts-grid">
+                    <div class="contacts-info">
+                        <h2 class="section-title">Контактная информация</h2>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">📞</div>
+                            <div class="contact-content">
+                                <h3>Телефоны</h3>
+                                <p><strong>Основной:</strong> +7 (495) 123-45-67</p>
+                                <p><strong>Аварийный:</strong> +7 (495) 987-65-43</p>
+                                <p class="work-time">Работаем 24/7</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">✉️</div>
+                            <div class="contact-content">
+                                <h3>Email</h3>
+                                <p><a href="mailto:info@electroservice.ru">info@electroservice.ru</a></p>
+                                <p class="work-time">Отвечаем в течение 15 минут</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">🏢</div>
+                            <div class="contact-content">
+                                <h3>Адрес офиса</h3>
+                                <p>346400, г. Новочеркасск,<br>ул. Электриков, д. 10, офис 15</p>
+                                <p class="work-time">Пн-Пт: 9:00 - 18:00</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">🔧</div>
+                            <div class="contact-content">
+                                <h3>Новочеркасск</h3>
+                                <p>Работаем по Новочеркасску и области</p>
+                                <p class="work-time">Выезд в течение 30 минут</p>
+                            </div>
+                        </div>
+                    </div>
+
+
+
+                    <div class="contacts-form">
+                        <h2 class="section-title">Напишите нам</h2>
+                        <form class="contact-form" onsubmit="return validateForm(event)">
+                            <div class="form-row">
+                                <input type="text" id="name" placeholder="Ваше имя" required>
+                                <input type="tel" id="phone" placeholder="+7 (___) ___-__-__" required>
+                            </div>
+                            <div class="form-row">
+                                <input type="email" id="email" placeholder="Email" required>
+                                <select id="serviceType" required>
+                                    <option value="">Тип задачи</option>
+                                    <option>Электромонтаж в квартире</option>
+                                    <option>Электромонтаж в доме</option>
+                                    <option>Электромонтаж в офисе</option>
+                                    <option>Аварийный вызов</option>
+                                    <option>Консультация</option>
+                                    <option>Другое</option>
+                                </select>
+                            </div>
+                            <textarea id="message" placeholder="Опишите вашу задачу" rows="5" required></textarea>
+                            <div class="form-row">
+                                <input type="file" id="file" accept="image/*,.pdf,.doc,.docx">
+                                <button type="submit" class="btn-primary">Отправить сообщение</button>
+                            </div>
+                        </form>
+                    </div>
+
+                    <div class="team">
+                        <h2 class="section-title">Наша команда</h2>
+                        <div class="team-grid">
+                            <div class="team-member">
+                                <div class="team-photo">
+                                    <img src="https://img.freepik.com/premium-photo/photo-electrical-technician-working_763111-37049.jpg" alt="Электрик">
+                                </div>
+                                <div class="team-info">
+                                    <h4>Андрей Петров</h4>
+                                    <p class="position">Главный электрик</p>
+                                    <p class="experience">Стаж: 15 лет</p>
+                                    <div class="certificates">
+                                        <span>Допуск до 1000В</span>
+                                        <span>Группа по ЭБ IV</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="team-member">
+                                <div class="team-photo">
+                                    <img src="https://avatars.mds.yandex.net/i?id=96d51735fde09cf1345e6e94bcfcb3bbe63e66fc-5696766-images-thumbs&n=13" alt="Электрик">
+                                </div>
+                                <div class="team-info">
+                                    <h4>Сергей Иванов</h4>
+                                    <p class="position">Электромонтажник</p>
+                                    <p class="experience">Стаж: 10 лет</p>
+                                    <div class="certificates">
+                                        <span>Допуск до 1000В</span>
+                                        <span>Группа по ЭБ III</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="team-member">
+                                <div class="team-photo">
+                                    <img src="https://resizer.mail.ru/p/1f5dbedf-e2ad-5ac8-9154-a5b622bdd15f/AQAFG-tpXOYn3tTxkZQr3R_3f2HzYBbKg2v6lNq--TGEB03NX5LMlKO2rajp6gEF1wZVdB3At32te_W0gnP16-WVWFw.jpg" alt="Электрик">
+                                </div>
+                                <div class="team-info">
+                                    <h4>Николай Василенко</h4>
+                                    <p class="position">Слаботочник</p>
+                                    <p class="experience">Стаж: 8 лет</p>
+                                    <div class="certificates">
+                                        <span>Слаботочные сети</span>
+                                        <span>Системы "Умный дом"</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="team-member">
+                                <div class="team-photo">
+                                    <img src="https://avatars.mds.yandex.net/i?id=df50e77222b90c8d41893a0698d8d8fd_l-12421994-images-thumbs&n=13" alt="Электрик">
+                                </div>
+                                <div class="team-info">
+                                    <h4>Алексей Кузнецов</h4>
+                                    <p class="position">Аварийная служба</p>
+                                    <p class="experience">Стаж: 12 лет</p>
+                                    <div class="certificates">
+                                        <span>Выезд 24/7</span>
+                                        <span>Группа по ЭБ IV</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="footer"></footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

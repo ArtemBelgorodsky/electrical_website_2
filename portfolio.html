@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфолио - ЭлектроСервис</title>
+    <meta name="description" content="Наши работы по электромонтажу. Фото до и после. Реальные проекты.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/print.css" media="print">
+</head>
+<body>
+    <header id="header"></header>
+
+    <main>
+        <section class="portfolio-hero">
+            <div class="container">
+                <h1>Наши работы</h1>
+                <p>Более 500 успешно выполненных проектов</p>
+            </div>
+        </section>
+
+        <section class="portfolio">
+            <div class="container">
+                <div class="portfolio-filters">
+                    <button class="filter-btn active" data-filter="all">Все</button>
+                    <button class="filter-btn" data-filter="apartments">Квартиры</button>
+                    <button class="filter-btn" data-filter="houses">Загородные дома</button>
+                    <button class="filter-btn" data-filter="commerce">Коммерция</button>
+                </div>
+
+                <div class="portfolio-grid" id="portfolioGrid">
+                    <!-- Квартира 1 -->
+                    <div class="service-card" data-category="apartments">
+                        <div class="service-image" style="background-image: url('https://avatars.mds.yandex.net/i?id=3b05d757a686f29c52e1723063a4217e_l-5233165-images-thumbs&n=13');"></div>
+                        <div class="service-content">
+                            <h3>2-комнатная квартира</h3>
+                            <p>Полная замена электропроводки в квартире 56 м². Установка нового электрощита, монтаж розеток и выключателей.</p>
+                            <button class="btn-primary" onclick="openImageModal('https://avatars.mds.yandex.net/i?id=3b05d757a686f29c52e1723063a4217e_l-5233165-images-thumbs&n=13')">Смотреть проект</button>
+                        </div>
+                    </div>
+
+                    <!-- Квартира 2 -->
+                    <div class="service-card" data-category="apartments">
+                        <div class="service-image" style="background-image: url('https://avatars.mds.yandex.net/i?id=ddba51881ee2a96fce6b742512a9453a_l-5888735-images-thumbs&n=13');"></div>
+                        <div class="service-content">
+                            <h3>1-комнатная квартира</h3>
+                            <p>Замена розеток и выключателей, установка точечного освещения в потолке.</p>
+                            <button class="btn-primary" onclick="openImageModal('https://avatars.mds.yandex.net/i?id=ddba51881ee2a96fce6b742512a9453a_l-5888735-images-thumbs&n=13')">Смотреть проект</button>
+                        </div>
+                    </div>
+
+                    <!-- Загородный дом 1 -->
+                    <div class="service-card" data-category="houses">
+                        <div class="service-image" style="background-image: url('https://api1.tutoronline.ru:2053/fapi/api/content/file/gdzfileprod/gdzFiles/81cb82a4-d551-4054-b9e5-0a2e41769a3d_fullsize.jpg');"></div>
+                        <div class="service-content">
+                            <h3>Частный дом</h3>
+                            <p>Монтаж электрощита 3-фазного ввода 15 кВт. Установка системы заземления.</p>
+                            <button class="btn-primary" onclick="openImageModal('https://api1.tutoronline.ru:2053/fapi/api/content/file/gdzfileprod/gdzFiles/81cb82a4-d551-4054-b9e5-0a2e41769a3d_fullsize.jpg')">Смотреть проект</button>
+                        </div>
+                    </div>
+
+                    <!-- Загородный дом 2 -->
+                    <div class="service-card" data-category="houses">
+                        <div class="service-image" style="background-image: url('https://avatars.mds.yandex.net/i?id=53a15402c615b721e3fe9e427454e98c_l-4713335-images-thumbs&n=13');"></div>
+                        <div class="service-content">
+                            <h3>Коттедж</h3>
+                            <p>Полный электромонтаж в доме 150 м². Установка системы "Умный дом".</p>
+                            <button class="btn-primary" onclick="openImageModal('https://avatars.mds.yandex.net/i?id=53a15402c615b721e3fe9e427454e98c_l-4713335-images-thumbs&n=13')">Смотреть проект</button>
+                        </div>
+                    </div>
+
+                    <!-- Офис -->
+                    <div class="service-card" data-category="commerce">
+                        <div class="service-image" style="background-image: url('https://i.pinimg.com/originals/84/81/b4/8481b423a7aa824bf39c11a91c5518ac.jpg');"></div>
+                        <div class="service-content">
+                            <h3>Офисное помещение</h3>
+                            <p>Организация 15 рабочих мест, монтаж кабель-каналов, установка распределительных щитов.</p>
+                            <button class="btn-primary" onclick="openImageModal('https://i.pinimg.com/originals/84/81/b4/8481b423a7aa824bf39c11a91c5518ac.jpg')">Смотреть проект</button>
+                        </div>
+                    </div>
+
+                    <!-- Кафе -->
+                    <div class="service-card" data-category="commerce">
+                        <div class="service-image" style="background-image: url('https://i.pinimg.com/736x/f9/68/cf/f968cf77a0bf215daceb1c0196447de8.jpg');"></div>
+                        <div class="service-content">
+                            <h3>Кафе</h3>
+                            <p>Установка витринного освещения, подключение профессионального оборудования, монтаж системы вентиляции.</p>
+                            <button class="btn-primary" onclick="openImageModal('https://i.pinimg.com/736x/f9/68/cf/f968cf77a0bf215daceb1c0196447de8.jpg')">Смотреть проект</button>
+                        </div>
+                    </div>
+
+                    <!-- Магазин -->
+                    <div class="service-card" data-category="commerce">
+                        <div class="service-image" style="background-image: url('https://avatars.mds.yandex.net/get-ydo/4421910/2a0000018b625d4fa17f009d357e6ede1cbe/diploma');"></div>
+                        <div class="service-content">
+                            <h3>Продовольственный магазин</h3>
+                            <p>Монтаж силовых линий, установка холодильного оборудования, витринное освещение.</p>
+                            <button class="btn-primary" onclick="openImageModal('https://avatars.mds.yandex.net/get-ydo/4421910/2a0000018b625d4fa17f009d357e6ede1cbe/diploma')">Смотреть проект</button>
+                        </div>
+                    </div>
+
+                    <!-- Ресторан -->
+                    <div class="service-card" data-category="commerce">
+                        <div class="service-image" style="background-image: url('https://i.pinimg.com/originals/73/2f/51/732f51e73dbe1ce15f06f4eb49d370e6.jpg');"></div>
+                        <div class="service-content">
+                            <h3>Ресторан</h3>
+                            <p>Подключение профессионального кухонного оборудования, монтаж системы вентиляции, декоративная подсветка.</p>
+                            <button class="btn-primary" onclick="openImageModal('https://i.pinimg.com/originals/73/2f/51/732f51e73dbe1ce15f06f4eb49d370e6.jpg')">Смотреть проект</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="footer"></footer>
+
+    <!-- Portfolio Modal -->
+    <div id="portfolioModal" class="modal">
+        <div class="modal-content portfolio-modal-content">
+            <span class="close" onclick="closeModal('portfolioModal')">×</span>
+            <h3 id="portfolioModalTitle">Проект</h3>
+            <div id="portfolioModalImages"></div>
+            <p id="portfolioModalDescription"></p>
+        </div>
+    </div>
+
+    <div id="imageModal" class="modal">
+        <div class="modal-content image-modal-content">
+            <span class="close" onclick="closeModal('imageModal')">×</span>
+            <img id="modalImage" alt="Увеличенное изображение">
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
